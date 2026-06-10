@@ -1,0 +1,57 @@
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:id="@+id/relativeId">-->
+
+
+
+<!--    <WebView-->
+
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:id="@+id/webView"-->
+<!--            android:layout_gravity="center_horizontal"-->
+<!--            android:layout_weight="0.02" />-->
+
+<!--    <FrameLayout-->
+<!--        android:id="@+id/otp_frame"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="80dp"-->
+<!--        android:layout_alignBottom="@+id/webView"-->
+<!--        android:layout_centerHorizontal="true"></FrameLayout>-->
+
+<!--</RelativeLayout>-->
+
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/relativeId"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true">
+
+    <!-- ✅ WebView fills all space except bottom OTP frame -->
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_above="@id/otp_frame"
+        android:overScrollMode="never"
+        android:scrollbarStyle="outsideOverlay"
+        android:background="#FFFFFF" />
+
+    <!-- ✅ Bottom bar positioned just above nav bar -->
+    <FrameLayout
+        android:id="@+id/otp_frame"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="#F8F8F8"
+        android:elevation="8dp" />
+
+</RelativeLayout>

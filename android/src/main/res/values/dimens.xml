@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 👇 Small safe-area padding for bottom, works across devices -->
+    <dimen name="safe_area_bottom_padding">8dp</dimen>
+</resources>

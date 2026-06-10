@@ -1,0 +1,20 @@
+name: cc_avenue_example
+description: Example app for the cc_avenue Flutter plugin.
+publish_to: none
+
+environment:
+  sdk: ">=2.17.1 <4.0.0"
+
+dependencies:
+  cc_avenue:
+    path: ../
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
